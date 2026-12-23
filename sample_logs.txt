@@ -1,0 +1,18 @@
+
+2026-12-23 09:00:12 INFO User admin logged in successfully from 192.168.1.10
+2026-12-23 09:05:20 FAILED_LOGIN User login failed from 192.168.1.50
+2026-12-23 09:05:45 FAILED_LOGIN User login failed from 192.168.1.50
+2026-12-23 09:06:10 FAILED_LOGIN User login failed from 192.168.1.50
+2026-12-23 09:06:30 FAILED_LOGIN User login failed from 192.168.1.50
+2026-12-23 09:07:00 FAILED_LOGIN User login failed from 192.168.1.50
+2026-12-23 09:10:15 INFO User student logged in successfully from 192.168.1.20
+2026-12-23 09:15:30 FAILED_LOGIN User login failed from 10.0.0.15
+2026-12-23 09:16:00 INFO User guest logged in successfully from 192.168.1.30
+2026-12-23 09:20:45 FAILED_LOGIN User login failed from 10.0.0.15
+2026-12-23 09:25:10 INFO User admin logged in successfully from 192.168.1.10
+2026-12-23 09:30:00 FAILED_LOGIN User login failed from 172.16.0.8
+2026-12-23 09:30:30 FAILED_LOGIN User login failed from 172.16.0.8
+2026-12-23 09:31:00 FAILED_LOGIN User login failed from 172.16.0.8
+2026-12-23 10:00:00 FAILED_LOGIN User login failed from 192.168.1.80
+2026-12-23 10:00:30 FAILED_LOGIN User login failed from 192.168.1.80
+2026-12-23 10:01:00 FAILED_LOGIN User login failed from 192.168.1.80

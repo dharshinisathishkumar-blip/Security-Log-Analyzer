@@ -1,0 +1,4 @@
+IP: 192.168.1.50 | Attempts: 5 | Severity: HIGH | Alert: Possible brute-force activity
+IP: 10.0.0.15 | Attempts: 2 | Severity: LOW | Alert: Few failed login attempts
+IP: 172.16.0.8 | Attempts: 3 | Severity: MEDIUM | Alert: Repeated failed login attempts
+IP: 192.168.1.80 | Attempts: 3 | Severity: MEDIUM | Alert: Repeated failed login attempts

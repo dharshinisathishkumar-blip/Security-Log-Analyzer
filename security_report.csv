@@ -1,0 +1,5 @@
+IP Address,Failed Attempts,Severity,Alert,First Failed Attempt,Last Failed Attempt
+192.168.1.50,5,HIGH,Possible brute-force activity,2026-12-23 09:05:20,2026-12-23 09:07:00
+10.0.0.15,2,LOW,Few failed login attempts,2026-12-23 09:15:30,2026-12-23 09:20:45
+172.16.0.8,3,MEDIUM,Repeated failed login attempts,2026-12-23 09:30:00,2026-12-23 09:31:00
+192.168.1.80,3,MEDIUM,Repeated failed login attempts,2026-12-23 10:00:00,2026-12-23 10:01:00
